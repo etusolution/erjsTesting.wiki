@@ -127,7 +127,8 @@ Welcome to Etu Recommander/Insight! This document will show you how to use `pyth
 
 	- Target url setting and initializing web browser driver(s)
 	```
-	url = "http://localhost/"
+	url = "https://etusolution.github.io/erjsTesting"
+	#url = "http://localhost/"
 	#url = "file:///Users/summitsuen/Documents/erjsTesting/index.html"
 	#url = "https://suensummit.github.io/erjsTesting/"
 
